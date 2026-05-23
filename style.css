@@ -1,0 +1,316 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    /* Allow scrolling on smaller devices when content stacks */
+    overflow-x: hidden; 
+}
+
+#page1 {
+    height: 100%;
+    width: 100%;
+}
+
+#page2 {
+    background-color: rgba(224, 222, 222, 0.685);
+    height: 100%;
+    width: 100%;
+}
+
+.page3 {
+    background-color: rgba(224, 222, 222, 0.685);
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+
+.page4 {
+    background-color: rgba(224, 222, 222, 0.685);
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+
+#header {
+    height: 100%;
+    width: 100%;
+    background-image: url(https://wallpapers.com/images/hd/nature-flower-zg45w6j8sslxrmaj.jpg);
+    background-size: cover;
+    background-position: center; /* Ensures image stays centered */
+}
+
+.bar {
+    height: 20px;
+    padding: 5px;
+    display: flex;
+    justify-content: space-evenly;
+    text-decoration: none;
+    gap: 900px; 
+}
+
+.main-text {
+    height: 100%;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 10px 10px 10px rgba(0, 0, 0, 0.685);
+}
+
+span {
+    margin-left: 250px;
+    display: block;
+    font-size: 50px;
+}
+
+.letest {
+    padding-top: 80px;
+    margin-top: 100px;
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    text-shadow: 3px 5px 10px rgba(0, 0, 0, 0.685);
+}
+
+.all {
+    padding-top: 150px;
+    padding-left: 200px;
+    padding-right: 200px;
+    gap: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.first {
+    height: 450px;
+    width: 300px;
+    background-color: rgba(218, 211, 211, 0.436);
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.685);
+}
+
+.two {
+    height: 450px;
+    width: 300px;
+    background-color: rgba(197, 196, 196, 0.436);
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.685);
+}
+
+.three {
+    height: 450px;
+    width: 300px;
+    background-color: rgba(197, 196, 196, 0.436);
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.685);
+}
+
+.first img,
+.two img,
+.three img {
+    height: 225px;
+    width: 300px;
+    object-fit: cover; /* Prevents image distortion */
+}
+
+p {
+    margin-top: 60px;
+    margin-left: 60px;
+    letter-spacing: 2px;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    margin-right: 35px;
+}
+
+#treeco {
+    display: flex;
+    gap: 100px;
+}
+
+#gree {
+    height: 750px;
+    width: 750px;
+}
+
+.hero-text h3 {
+    padding-top: 50px;
+    height: 33%;
+    width: 600px;
+}
+
+#about {
+    text-align: center;
+    height: 50px;
+    width: 70px;
+    margin-top: 180px;
+    margin-left: 150px;
+}
+
+.sub {
+    padding-top: 100px;
+    height: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+}
+
+#footer-text {
+    font-size: 50px;
+    height: 1px;
+    margin-top: 2px;
+    margin-left: 20px;
+    text-transform: uppercase;
+}
+
+input {
+    border: transparent;
+    margin: 5px;
+}
+
+button {
+    padding: 5px 10px;
+}
+
+#ico {
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+i {
+    font-size: 40px;
+    padding: 10px;
+}
+
+.icon-size {
+    font-size: 100px;
+}
+
+/* =======================================================
+   RESPONSIVE MEDIA QUERIES
+   ======================================================= */
+
+/* Table / Laptops (Max-width: 1024px) */
+@media (max-width: 1024px) {
+    .bar {
+        gap: normal;
+        justify-content: space-between;
+        padding: 10px 50px;
+    }
+    .all {
+        padding-left: 50px;
+        padding-right: 50px;
+        flex-wrap: wrap; /* Allows cards to drop to the next line if cramped */
+    }
+    span {
+        margin-left: 50px;
+    }
+    #treeco {
+        gap: 50px;
+        padding: 0 50px;
+    }
+    #gree {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+    .hero-text h3 {
+        width: 100%;
+    }
+    #about {
+        margin-left: 50px;
+    }
+}
+
+/* Tablets & Mobile Landscape (Max-width: 768px) */
+@media (max-width: 768px) {
+    /* Allow pages to expand based on content instead of rigid 100% */
+    #page2, .page3, .page4 {
+        height: auto;
+        min-height: 100vh;
+        padding-bottom: 50px;
+    }
+    .bar {
+        justify-content: space-around;
+        padding: 10px;
+    }
+    .main-text {
+        font-size: 40px;
+        flex-direction: column;
+        text-align: center;
+    }
+    span {
+        margin-left: 0;
+        font-size: 40px;
+    }
+    .all {
+        flex-direction: column; /* Stack cards vertically */
+        padding-top: 50px;
+        gap: 50px;
+    }
+    .first, .two, .three {
+        width: 80%;
+        height: auto;
+        padding-bottom: 20px;
+    }
+    .first img, .two img, .three img {
+        width: 100%;
+        height: auto;
+    }
+    p {
+        margin: 20px; /* Fix text overflowing out of cards */
+    }
+    #treeco {
+        flex-direction: column; /* Stack tree section */
+        align-items: center;
+        text-align: center;
+    }
+    #about {
+        margin: 50px auto 20px; /* Center 'about' section */
+    }
+    .sub {
+        flex-direction: column;
+        align-items: center;
+    }
+    #ico {
+        flex-wrap: wrap; /* Wrap icons so they don't squish */
+    }
+}
+
+/* Mobile Portrait (Max-width: 480px) */
+@media (max-width: 480px) {
+    .main-text {
+        font-size: 30px;
+    }
+    span {
+        font-size: 30px;
+    }
+    .letest {
+        margin-top: 50px;
+        padding-top: 20px;
+        font-size: 24px;
+    }
+    .first, .two, .three {
+        width: 95%; /* Use almost full screen width for cards */
+    }
+    #footer-text {
+        font-size: 30px;
+        margin-left: 0;
+        text-align: center;
+        height: auto;
+    }
+    .icon-size {
+        font-size: 60px;
+    }
+    i {
+        font-size: 30px;
+    }
+}
